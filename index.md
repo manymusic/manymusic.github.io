@@ -2,24 +2,27 @@
 title: Home
 layout: home
 ---
-<!-- <img src="figs/logo-four.png" alt="ManyMusic Logo" style="width: 200px"> -->
 <img src="figs/manymusic-overview.png" alt="ManyMusic Overview" style="width: 700px">
 
 ManyMusic🎵[^1] is a project dedicated for deep-phenotyping of music-evoked emotions using 1K+ full-length musical pieces, continuous emotional rating timeseries, electrophysiological signals, and functional neuroimaging data.
 
-This project is still ongoing. We finished the stimulus curation and validation phases, and we finished collecting EEG+ data.
-Currently, we are collecting fMRI+ data. We expect to complete the data collection by September 2026.
+This project is still ongoing. We finished the stimulus curation and validation phases, and we finished collecting EEG+ and fMRI+ data.
+Currently, we are analysing the data and preparing for the publication.
 The data and code will be made openly available upon the project completion.
-
-Please see our recent [poster] for the current status of the project as of Jan 2026.
 
 ## News & Updates
 
+- 2026-10-16: [ManyMusic-Acq] fMRI+ data acquisition has been completed, which concluded the entire data collection of ManyMusic! 🎉
 - 2026-05-07: [ManyMusic-Acq] fMRI+ data acquisition has been started! Check out the dashboard for the current progress. 🧠
 - 2026-05-04: [ManyMusic-Rec] EEG+ data acquisition is completed! We are now preparing the data for public release. Stay tuned! 🎉
 - 2025-12-11: [ManyMusic-Rec] EEG+ data recording has been started! Check out the dashboard for the current progress. 📊
 - 2025-10-14: [ManyMusic-Stim] HCMIR workshop paper is published! Stimulus set and validation data are now available. 🎉
 - 2025-09-15: ManyMusic website is launched! 🚀
+
+## Dissemination
+- 2026-09-23: _Building a 1,000-Song Naturalistic EEG Dataset: Practical Lessons from ManyMusic🎶_, CuttingGardens (the annual meeting of CuttingEEG), local program in Frankfurt am Main, CoBIC, [[workshop-1]].
+- 2026-01-19: _Deep Phenotyping of Affective Experiences Evoked by Music: “ManyMusic🎶”_, Scientific Advisory Board meeting, MPIEA, Frankfurt am Main, [[poster-1]].
+- 2023-10-16: _Deep Phenotyping of Affective Experiences Evoked by Music: “ManyMusic🎶”_ (study proposal), CuttingGardens (the annual meeting of CuttingEEG), local program in Frankfurt am Main, ESI, [[poster-0]].
 
 ## Subprojects
 
@@ -35,4 +38,6 @@ More to come! 😃
 [ManyMusic-Rec]: /rec/
 [ManyMusic-Stim]: /stim/
 [ManyMusic-Acq]: /acq/
-[poster]: /figs/kim+.2026.musafx.sab.pdf
+[poster-0]: /pdf/kim.2023.musafx.cuttingeeg.pdf
+[poster-1]: /pdf/kim.2026.musafx.sab.pdf
+[workshop-1]: /pdf/kim.2026.musafx.cuttingeeg.pdf
