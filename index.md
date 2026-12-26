@@ -1,6 +1,7 @@
 ---
 title: Home
 layout: home
+nav_order: 1
 ---
 <img src="figs/manymusic-overview.png" alt="ManyMusic Overview" style="width: 700px">
 
